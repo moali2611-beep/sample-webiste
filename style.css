@@ -1,0 +1,85 @@
+/* General page style */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f7f9f8;
+}
+
+/* Header and menu */
+header {
+  background: #1f5f46;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+header h1 { margin: 5px 0; }
+.logo { width: 60px; }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;          /* lets links move to the next line */
+  justify-content: center;
+  gap: 8px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+nav a:hover, nav a.active { background: #13402f; }
+
+/* Main content */
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+.banner { width: 100%; height: auto; }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: #dceee6; }
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+figure { margin: 0; text-align: center; }
+figure img { width: 100%; height: auto; }
+
+/* Forms */
+form { display: flex; flex-direction: column; gap: 8px; max-width: 400px; }
+input, textarea, select {
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+button {
+  padding: 10px;
+  font: inherit;
+  background: #1f5f46;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+footer {
+  background: #13402f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .gallery { grid-template-columns: 1fr; }
+  th, td { font-size: 14px; padding: 5px; }
+}
